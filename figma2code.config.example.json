@@ -1,0 +1,38 @@
+{
+  "figma": {
+    "token": "****",
+    "fileId": "ZJuxTgSdaGAd0Fx0fq1KlC",
+    "nodeIds": [
+      "1:23",
+      "4:56"
+    ]
+  },
+  "output": {
+    "dir": "src/components",
+    "framework": "react-ts-tailwind-cva"
+  },
+  "llm": {
+    "model": "claude-sonnet-4-6",
+    "maxTokens": 8192
+  },
+  "rules": {
+    "colors": {
+      "primary": "blue-600",
+      "secondary": "violet-500",
+      "danger": "red-500",
+      "neutral": "slate-600",
+      "background": "slate-50"
+    },
+    "spacing": "4px base grid — p-1=4px, p-2=8px, p-4=16px, p-8=32px",
+    "typography": {
+      "heading": "text-2xl font-bold tracking-tight",
+      "body": "text-sm font-normal text-slate-600",
+      "label": "text-xs font-medium uppercase tracking-wide"
+    },
+    "borderRadius": "rounded-lg for cards and inputs, rounded-full for badges and pills, rounded for buttons",
+    "custom": [
+      "Always add dark: variants for dark mode support",
+      "Use focus-visible:ring-2 focus-visible:ring-offset-2 for keyboard focus styles"
+    ]
+  }
+}
