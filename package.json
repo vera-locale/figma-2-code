@@ -1,5 +1,5 @@
 {
-  "name": "f2c",
+  "name": "@vera/f2c",
   "version": "1.0.0",
   "description": "CLI to convert Figma components to React/TypeScript/Tailwind/CVA using Claude",
   "type": "module",
