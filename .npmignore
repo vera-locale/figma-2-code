@@ -1,0 +1,9 @@
+src/
+.github/
+*.test.ts
+jest.config.js
+tsconfig.json
+.env
+.env.example
+*.config.json
+*.config.example.json
