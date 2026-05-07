@@ -61,8 +61,11 @@ export class ClaudeClient {
     }
 
     try {
-      const parsed = JSON.parse(textBlock.text) as GeneratedComponent;
-      return parsed;
+      const raw = textBlock.text
+        .replace(/^```(?:json)?\n?/, "")
+        .replace(/\n?```$/, "")
+        .trim();
+      return JSON.parse(raw) as GeneratedComponent;
     } catch {
       throw new Error(`Failed to parse Claude response as JSON:\n${textBlock.text}`);
     }
@@ -154,7 +157,11 @@ Return ONLY the JSON object (no markdown fences, no extra text):
     }
 
     try {
-      return JSON.parse(textBlock.text) as GeneratedComponent;
+      const raw = textBlock.text
+        .replace(/^```(?:json)?\n?/, "")
+        .replace(/\n?```$/, "")
+        .trim();
+      return JSON.parse(raw) as GeneratedComponent;
     } catch {
       throw new Error(`Failed to parse Claude response as JSON:\n${textBlock.text}`);
     }

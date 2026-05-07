@@ -1,0 +1,16 @@
+{
+  "figma": {
+    "fileId": "rpkRIhoHu4WJSYbXN1BQEB",
+    "nodeIds": [
+        "1-129"
+    ]
+  },
+  "output": {
+    "dir": "src/components",
+    "framework": "react-ts-tailwind-cva"
+  },
+  "llm": {
+    "model": "claude-sonnet-4-6",
+    "maxTokens": 8192
+  }
+}

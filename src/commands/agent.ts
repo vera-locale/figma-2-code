@@ -7,6 +7,9 @@ import { loadConfig, validateConfig } from "../config/loader.js";
 import { writeComponent, printComponentSummary } from "../utils/writer.js";
 import { logger } from "../utils/logger.js";
 import type { GeneratedComponent } from "../claude/client.js";
+import dotenv from "dotenv"
+
+dotenv.config()
 
 function resolveApiKey(): string {
   const key = process.env.ANTHROPIC_API_KEY;
